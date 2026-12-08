@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matinee: free classic movies</title>
+<meta name="description" content="Stream 51 classic public-domain movies free. No account, no ads. Built entirely by AI.">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">MATINEE</div>
+  <nav>
+    <button class="tab on" data-view="home">Home</button>
+    <button class="tab" data-view="list">My List</button>
+  </nav>
+  <input id="q" type="search" placeholder="Search movies" aria-label="Search movies">
+</header>
+
+<main id="main">
+  <section id="hero" class="hero"></section>
+  <div id="rows"></div>
+</main>
+
+<div id="detail" class="sheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true">
+    <button class="x" aria-label="Close">✕</button>
+    <div class="sheet-art"></div>
+    <div class="sheet-body"></div>
+  </div>
+</div>
+
+<div id="player" class="player" hidden>
+  <video id="video" controls playsinline preload="metadata"></video>
+  <button class="back" aria-label="Back">← Back</button>
+  <div class="ptitle"></div>
+</div>
+
+<footer class="foot">
+  Every movie is in the public domain, streamed from the <a href="https://archive.org/details/feature_films" target="_blank" rel="noopener">Internet Archive</a>.
+  Built by AI for <a href="https://www.youtube.com/@AiCanBuildItRight" target="_blank" rel="noopener">AI Can Build It Right?</a> · Not affiliated with any streaming service.
+</footer>
+<script src="catalog.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
