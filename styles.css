@@ -66,4 +66,4 @@ nav { display:flex; gap:6px; }
 .tile .ov i { font-style:normal; color:var(--gold); font-size:12px; margin-top:4px; font-weight:700; }
 .top { flex-wrap:nowrap; } nav, .tab { white-space:nowrap; }
 .hero p { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
-@media (max-width:520px) { #q { width:34vw; } .top { gap:8px; padding:10px 12px; } .tile .ov b { font-size:14px; } }
+@media (max-width:520px) { #q { width:auto; flex:1 1 0; min-width:0; } .logo { letter-spacing:1.5px; } .top { gap:8px; padding:10px 12px; } .tile .ov b { font-size:14px; } }
